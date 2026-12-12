@@ -10,9 +10,10 @@ type Constants = {
 
 export const appConstants: Constants = {
   socialUrls: {
-    emailAddress: 'hugo.kat3@gmail.com',
+    emailAddress: 'hugo.business@gmail.com',
     github:       'https://github.com/hkattt',
-    linkedin:     'https://www.linkedin.com/in/hugo-kat'
+    linkedin:     'https://www.linkedin.com/in/hugo-kat',
+    itchio:       'https://hkattt.itch.io'
   },
   collections: {
     projects:    'projects',
