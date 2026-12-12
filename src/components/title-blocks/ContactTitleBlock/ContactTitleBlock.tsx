@@ -1,5 +1,5 @@
 ﻿import React from 'react';
-import { FaGithub, FaLinkedinIn, FaEnvelope } from 'react-icons/fa';
+import { FaGithub, FaLinkedinIn, FaItchIo, FaEnvelope } from 'react-icons/fa';
 
 import { TitleBlock } from '@/components/ui/TitleBlock';
 import { LinkButton } from '@/components/ui/Button';
@@ -17,7 +17,8 @@ export const ContactTitleBlock: React.FC = () => {
       <div className={styles.socials}>
         <LinkButton href={appConstants.socialUrls.github} icon={<FaGithub />}>GitHub</LinkButton>
         <LinkButton href={appConstants.socialUrls.linkedin} icon={<FaLinkedinIn />}>LinkedIn</LinkButton>
-        <LinkButton href={`mailto:${appConstants.socialUrls.emailAddress}`} icon={<FaEnvelope />}>{appConstants.socialUrls.emailAddress}</LinkButton>
+        <LinkButton href={appConstants.socialUrls.itchio} icon={<FaItchIo />}>itch.io</LinkButton>
+        {/*<LinkButton href={`mailto:${appConstants.socialUrls.emailAddress}`} icon={<FaEnvelope />}>{appConstants.socialUrls.emailAddress}</LinkButton>*/}
       </div>
     </TitleBlock>
   );
